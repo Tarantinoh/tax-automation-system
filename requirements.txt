@@ -1,0 +1,6 @@
+pandas
+openpyxl
+matplotlib
+selenium
+webdriver-manager
+python-dotenv

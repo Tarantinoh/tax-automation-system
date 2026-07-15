@@ -1,0 +1,14 @@
+Tax Data Processing Summary
+===========================
+Total rows processed: 100
+Total VAT amount: Ugx 260,642,000
+Average VAT amount: Ugx 2,606,420
+Overdue filings: 26
+Pending filings: 74
+
+Top 5 companies by VAT amount:
+- Mityana Transport: Ugx 16,663,000
+- Ngora Mills: Ugx 11,768,000
+- Kampala Traders: Ugx 11,383,000
+- Entebbe Freight: Ugx 10,691,000
+- Mukono Textiles: Ugx 10,626,000

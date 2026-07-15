@@ -1,0 +1,21 @@
+{
+    "project": {
+        "name": "Tax Automation System",
+        "version": "1.0.0",
+        "author": "Your Name"
+    },
+    "email": {
+        "subject": "✅ Tax Automation Report",
+        "include_dashboard": true,
+        "include_summary": true
+    },
+    "processing": {
+        "vat_withholding_rate": 0.06,
+        "high_priority_threshold": 2000000,
+        "enable_browser_automation": false
+    },
+    "logging": {
+        "level": "INFO",
+        "retain_logs_days": 30
+    }
+}

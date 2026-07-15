@@ -1,0 +1,14 @@
+Tax Data Processing Summary
+===========================
+Total rows processed: 100
+Total VAT amount: Ugx 251,195,000
+Average VAT amount: Ugx 2,511,950
+Overdue filings: 26
+Pending filings: 74
+
+Top 5 companies by VAT amount:
+- Ishaka Pharma: Ugx 17,157,000
+- Kira Constructions: Ugx 16,268,000
+- Mbarara Farms: Ugx 15,886,000
+- Butaleja Rice: Ugx 15,074,000
+- Entebbe Freight: Ugx 13,435,000
